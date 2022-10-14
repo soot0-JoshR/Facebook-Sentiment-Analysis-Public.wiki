@@ -1,18 +1,26 @@
 # Iteration 2: Design
 
-1. Team Info
-Team Name: Facebook Sentiment Analysis
+## 1. Team Info:
 
-Team Members: Joshua Ritter, Alessandro Rodriguez, Erick De La Rosa Campos
+### Team Name:
+#### Facebook Sentiment Analysis
 
-2. Vision Statement
+### Team Members:
+* **Joshua Ritter**
+* **Alessandro Rodrigue**
+* **Erick De La Rosa Campos**
+
+## 2. Vision Statement
+
 A tool that searches for keywords in Facebook posts and comments and performs sentiment analysis on text data extracted from the user feed(s). The user of the application selects from a list of companies and a list of keywords and then requests text data from the Facebook feeds of those companies' profiles. The request is carried out with a button press that sends an API call for authorization and then the application begins extracting the text data. Once the text is extracted from the Facebook users' (the companies) feeds, sentiment analysis is performed on the text. The user can then sort the results by keyword, user/company name, date/time, and/or general sentiment toward a given powertrain.
+***
 
-3. Feature List
-> * Gather information based on keywords
-> * Get keywords straight from a file in order to add more in the future
-> * Sorting of data gathered
-> * UI for easy access
+
+3. Feature/Use-case List
+> * Easy to use UI presents user with options for companies and keywords to select from.
+> * Gathering information based on keywords and company.
+> * Performing sentiment analysis on extracted text data.
+> * Sorting of data gathered.
 
 4. UML Use Case Diagram
 image
@@ -28,4 +36,4 @@ Runs sentiment analysis on text data extracted from posts and comments using the
 Sorting Data
 Sorting feedback data from sentiment analysis. Can be sorted by keyword, user/company name, date/time, and/or general sentiment.
 7. Architecture
-Facebook's Graph API. PycURL for accesing Facebook's API. Python NLTK library for sentiment analysis.
+Facebook's Graph API. Pyfacebook for accessing Facebook's API. Python NLTK library for sentiment analysis.
