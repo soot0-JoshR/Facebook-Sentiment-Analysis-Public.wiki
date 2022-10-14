@@ -23,7 +23,7 @@ A tool that searches for keywords in Facebook posts and comments and performs se
 > * Sorting of data gathered.
 
 ## 4. UML Use Case Diagram
-image
+![UML diagram](https://drive.google.com/file/d/12A-1TBEWD3z5OGMpTi60Jg7KwbNSrxEn/view?usp=sharing)
 
 ## 5. UI Sketches
 image
