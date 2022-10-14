@@ -6,13 +6,14 @@ Team Name: Facebook Sentiment Analysis
 Team Members: Joshua Ritter, Alessandro Rodriguez, Erick De La Rosa Campos
 
 2. Vision Statement
-A tool that searches Facebook for keywords from Donaldson's client companies and analyses them to understand company sentiment for alternative powertrain.
+A tool that searches for keywords in Facebook posts and comments and performs sentiment analysis on text data extracted from the user feed(s). The user of the application selects from a list of companies and a list of keywords and then requests text data from the Facebook feeds of those companies' profiles. The request is carried out with a button press that sends an API call for authorization and then the application begins extracting the text data. Once the text is extracted from the Facebook users' (the companies) feeds, sentiment analysis is performed on the text. The user can then sort the results by keyword, user/company name, date/time, and/or general sentiment toward a given powertrain.
 
 3. Feature List
-Gather information based on keywords
-Get keywords straight from a file in order to add more in the future
-Sorting of data gathered
-UI for easy access
+> * Gather information based on keywords
+> * Get keywords straight from a file in order to add more in the future
+> * Sorting of data gathered
+> * UI for easy access
+
 4. UML Use Case Diagram
 image
 
@@ -21,7 +22,7 @@ image
 
 6. Key use-cases
 Searching for a company/keywords:
-User selects companies and keywords and presses a button to get a request. Application sends warning to user showing amount of requests left since Facebook only allows for 200 * Number of users calls per hour. User will then either accept or decline and the data will be dumped to them.
+User selects companies and keywords and presses a button to get a request. The application sends a warning to the user showing amount of requests left since Facebook only allows for 200 * Number of users calls per hour. User will then either accept or decline and the data will be dumped to them.
 Sentiment Analysis
 Runs sentiment analysis on text data extracted from posts and comments using the NLTK python library.
 Sorting Data
