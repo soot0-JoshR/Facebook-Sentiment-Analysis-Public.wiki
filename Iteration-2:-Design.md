@@ -16,24 +16,24 @@ A tool that searches for keywords in Facebook posts and comments and performs se
 ***
 
 
-3. Feature/Use-case List
+## 3. Feature List
 > * Easy to use UI presents user with options for companies and keywords to select from.
 > * Gathering information based on keywords and company.
 > * Performing sentiment analysis on extracted text data.
 > * Sorting of data gathered.
 
-4. UML Use Case Diagram
+## 4. UML Use Case Diagram
 image
 
-5. UI Sketches
+## 5. UI Sketches
 image
 
-6. Key use-cases
+## 6. Key use-cases
 Searching for a company/keywords:
 User selects companies and keywords and presses a button to get a request. The application sends a warning to the user showing amount of requests left since Facebook only allows for 200 * Number of users calls per hour. User will then either accept or decline and the data will be dumped to them.
 Sentiment Analysis
 Runs sentiment analysis on text data extracted from posts and comments using the NLTK python library.
 Sorting Data
 Sorting feedback data from sentiment analysis. Can be sorted by keyword, user/company name, date/time, and/or general sentiment.
-7. Architecture
+## 7. Architecture
 Facebook's Graph API. Pyfacebook for accessing Facebook's API. Python NLTK library for sentiment analysis.
