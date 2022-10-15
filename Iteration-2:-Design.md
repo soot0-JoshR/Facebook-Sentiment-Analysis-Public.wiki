@@ -35,7 +35,12 @@ A tool that searches for keywords in Facebook posts and comments and performs se
 * Runs sentiment analysis on text data extracted from posts and comments using the NLTK python library.
 * Sorting Data
 * Sorting feedback data from sentiment analysis. Can be sorted by keyword, user/company name, date/time, and/or general sentiment.
-## 7. Architecture
+
+## 7. Sequence Diagrams:
+![Sequence_Diagram drawio](https://user-images.githubusercontent.com/50445055/195959691-e893dc86-9dfb-40fe-83af-524f375c65eb.png)
+
+
+## 8. Architecture
 * Facebook's Graph API
 * pyfacebook for easily accessing Facebook's API via python
 * NLTK library for sentiment analysis.
