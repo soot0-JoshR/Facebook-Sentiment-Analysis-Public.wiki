@@ -43,3 +43,4 @@ A tool that searches for keywords in Facebook posts and comments and performs se
 ## 8. Architecture
 * Facebook's Graph API accessed through facebook python library.
 * NLTK library for sentiment analysis.
+[Project_Timeline.xlsx](https://github.com/soot0-JoshR/Facebook-Sentiment-Analysis-Public/files/9943033/Project_Timeline.xlsx)
