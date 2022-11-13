@@ -20,12 +20,12 @@ Access matrix, which users access which parts of the software.
 Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
 ### vii. Boundary conditions
 List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
-Subsystem services
+# 4. Subsystem services
 UML Class Diagram for each subsystem in 3.ii
-Glossary
-Appendix. Project Plan
+* Glossary
+* Appendix. Project Plan
 
 Project tasks (product backlog) and time needed to implement with a deadline.
-Reference.
+* Reference.
 
 [SDD explanations](https://www.cs.fsu.edu/~lacher/courses/COP3331/sdd.html).
