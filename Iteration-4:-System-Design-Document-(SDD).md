@@ -22,6 +22,9 @@ Describe how the global software control is implemented. In particular, this sec
 List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
 # 4. Subsystem services
 * UML Class Diagram for each subsystem in 3.ii
+
+***
+
 #### Glossary
 #### Appendix. Project Plan
 * Project tasks (product backlog) and time needed to implement with a deadline.
