@@ -4,7 +4,7 @@
 ### iii. Definitions, acronyms, and abbreviations
 ### iv. References
 ### v. Overview
-Current software architecture
+# Current software architecture
 Explain the existing system (if you do not have, skip).
 Proposed software architecture
 Overview
