@@ -1,7 +1,12 @@
 # 1. Introduction
 ### i. Purpose of the system
+##### The purpose of the system is to collect data from sentiment analysis on various powertrains used by companies in the automotive industry. 
 ### ii. Design goals
+##### Text is extracted from Facebook pages and sentiment analysis is performed on the information. Sentiment analysis is done using nltk with the VADER model and/or transformers using different BERT-based models. Data from sentiment analysis is then sorted, formatted and stored locally.
 ### iii. Definitions, acronyms, and abbreviations
+* ##### sentiment analysis - The use of computers to process natural language in an attempt to identify and extract information about the writer's affective state. (https://en.wiktionary.org/wiki/sentiment_analysis)
+* ##### nltk - A python library for natural language processing, stands for "natural language toolkit" (https://www.nltk.org/)
+* ##### VADER - 
 ### iv. References
 ### v. Overview
 
