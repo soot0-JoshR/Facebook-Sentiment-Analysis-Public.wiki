@@ -30,8 +30,9 @@ A database model such as [Entity-Relationship Diagram](https://drawio-app.com/en
 ### v. Access control and security
 Access matrix, which users access which parts of the software.
 ### vi. Global software control
-Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
+##### User will select what company they want to extract the data from and that would make a token to access the data which will then be used to extract the post and comment data and be sent to get analyzed. Once analyzed it'll send out a .txt file with the analysis. 
 ### vii. Boundary conditions
+##### 
 List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
 
 ***
