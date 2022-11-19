@@ -21,14 +21,15 @@ Explain the existing system (if you do not have, skip).
 
 # 3. Proposed software architecture
 ### i. Overview
+We went for an incremental development model so we started out with a basis of what processes, issues, and methods we would need and adjust to any unforeseen issues and requests that may later be made.
 ### ii. Subsystem decomposition
-A [UML Package Diagram](https://www.uml-diagrams.org/package-diagrams-overview.html) to depict the packages or subsystems in your system.
+Imported methods are split as to better work on pieces individually. These are commentToPostID to correlate the comments with each related post and output to a file, extract_comments to retrieve the comments from the SDK, extract_post_text to retrieve post text, and vader_analysis to get the sentiment of each post and comment, which will then mark them as negative, neutral, or positive to show the overall feeling of the text.
 ### iii. Hardware/software mapping
-A [UML Deployment Diagram](https://www.conceptdraw.com/examples/online-shopping-hardware-software-mapping) to depict what software components are deployed on what kind of hardware components.
+![image](https://github.com/soot0-JoshR/Facebook-Sentiment-Analysis-Public/blob/main/images/Iteration%204-3.2.png)
 ### iv. Persistent data management
-A database model such as [Entity-Relationship Diagram](https://drawio-app.com/entity-relationship-diagrams-with-draw-io/) ([video](https://www.youtube.com/watch?v=lAtCySGDD48)) or a [NoSQL data model](https://docs.mongodb.com/manual/core/data-modeling-introduction/).
+![image](https://github.com/soot0-JoshR/Facebook-Sentiment-Analysis-Public/blob/main/images/Iteration%204-3.4.png)
 ### v. Access control and security
-Access matrix, which users access which parts of the software.
+Users will be able to access companySearch and keywordSearch. 
 ### vi. Global software control
 ##### User will select what company they want to extract the data from and that would make a token to access the data which will then be used to extract the post and comment data and be sent to get analyzed. Once analyzed it'll send out a .txt file with the analysis. 
 ### vii. Boundary conditions
