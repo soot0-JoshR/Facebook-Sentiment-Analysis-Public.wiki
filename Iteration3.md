@@ -14,6 +14,12 @@
    The Facebook pages of a list of companies provided by the client.
 ### iii. Objectives and success criteria
 
+### iv. Definitions, acronyms, and abbreviations
+* ##### sentiment analysis - The use of computers to process natural language in an attempt to identify and extract information about the writer's affective state. (https://en.wiktionary.org/wiki/sentiment_analysis)
+* ##### nltk - A python library for natural language processing, stands for "natural language toolkit" (https://www.nltk.org/)
+* ##### VADER - Valence Aware Dictionary for Sentiment Reasoning. A rule-based model for sentiment analysis. (https://www.nltk.org/_modules/nltk/sentiment/vader.html)
+* ##### transformers - A python library for using machine learning models with PyTorch (in this case). (https://pypi.org/project/transformers/)
+* ##### BERT - Bidirectional Encoder Representations from Transformers. A natural language processing model. (https://huggingface.co/docs/transformers/model_doc/bert)
    
 ### 3. Feature List
    - Gather information based on keywords
