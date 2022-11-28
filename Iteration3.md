@@ -1,14 +1,19 @@
 # Iteration 3: RAD and First Implementation
 
-### 1. Team Info
+### Team Info
 
    ***Team Name:*** Facebook Sentiment Analysis
    
    ***Team Members:*** Joshua Ritter, Alessandro Rodriguez, Erick De La Rosa Campos
 
-### 2. Vision Statement
+### 1. Introduction
 
-   A tool that searches Facebook for keywords from Donaldson's client companies and analyses them to understand company sentiment for alternative powertrain.
+   ## i. Purpose of the system
+   A tool analyzing text from Facebook posts and determining sentiment for any alternative powertrains mentioned.
+   ## ii. Scope of the system
+   The Facebook pages of a list of companies provided by the client.
+   ## iii. Objectives and success criteria
+
    
 ### 3. Feature List
    - Gather information based on keywords
