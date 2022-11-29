@@ -24,11 +24,11 @@
    
 ### v. References
 
-#### (https://en.wiktionary.org/wiki/sentiment_analysis)
-#### (https://www.nltk.org/)
-#### (https://www.nltk.org/_modules/nltk/sentiment/vader.html)
-#### (https://pypi.org/project/transformers/)
-#### (https://huggingface.co/docs/transformers/model_doc/bert)
+#### https://en.wiktionary.org/wiki/sentiment_analysis
+#### https://www.nltk.org/
+#### https://www.nltk.org/_modules/nltk/sentiment/vader.html
+#### https://pypi.org/project/transformers/
+#### https://huggingface.co/docs/transformers/model_doc/bert
 
 ### vi. Overview
 
