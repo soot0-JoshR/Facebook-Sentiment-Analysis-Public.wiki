@@ -36,7 +36,7 @@
 
 #### UML Use Case Diagram
 
-![image](httpUML Use Case Diagrams://github.com/soot0-JoshR/Facebook-Sentiment-Analysis/blob/main/images/UML.drawio.png)
+  ![image](httpUML Use Case Diagrams://github.com/soot0-JoshR/Facebook-Sentiment-Analysis/blob/main/images/UML.drawio.png)
 
 #### UI Sketches
 
